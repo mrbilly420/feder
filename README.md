@@ -9,6 +9,10 @@ Feder ist ein Werkzeug für künstliche Schreiber und zugleich eine Schrift für
 
 Von [mrbilly420](https://x.com/mrbilly420).
 
+## Vom Gedanken dahinter
+
+Die meisten Anweisungen an künstliche Schreiber beschreiben den gewünschten Ton von außen, in nüchterner Sprache unserer Tage. Diese Unterweisung geht den umgekehrten Weg: Sie ist selbst in jener Sprache abgefaßt, die sie vom Schreiber verlangt. So liest der Agent nicht bloß, wie er schreiben soll, er hört es bereits; die Anweisung ist zugleich ihr eigenes Muster.
+
 ## Wie man es einrichtet
 
 ```bash
@@ -49,6 +53,10 @@ Aus dem dritten Abschnitt der Unterweisung:
 
 Das Werk steht unter [CC0 1.0 Universal](LICENSE). Es ist gemeinfrei und darf auch gewerblich genutzt werden, ohne daß man den Urheber nennen müßte.
 
+## Von Beiträgen
+
+Beiträge nimmt dieses Werk nicht an, weder Pull Requests noch Issues. Wer daran etwas zu bessern wünscht, der forke es und mache es sich zu eigen; die Lizenz gestattet es ohne weiteres.
+
 ## English
 
-Feder rewrites German text into historically informed prose of the eighteenth and nineteenth centuries without changing the meaning. Install with the command above; the skill name and folder are `feder`. The same text lives in `SKILL.md` and `AGENTS.md`. Licensed under [CC0 1.0](LICENSE).
+Feder rewrites German text into historically informed prose of the eighteenth and nineteenth centuries without changing the meaning. The idea behind it: most prompts describe a style from the outside, while Feder is written in the very style it asks for, so the instruction is also its own example. Install with the command above; the skill name and folder are `feder`. The same text lives in `SKILL.md` and `AGENTS.md`. Licensed under [CC0 1.0](LICENSE). This repo doesn't accept pull requests or issues: fork it and make it your own.
